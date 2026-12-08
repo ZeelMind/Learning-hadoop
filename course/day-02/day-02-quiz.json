@@ -1,0 +1,92 @@
+[
+  {
+    "question": "Distributed systems coordinate using?",
+    "choices": [
+      "Shared RAM always",
+      "Network communication"
+    ],
+    "correct_index": 1,
+    "explanation": "Independent components exchange messages."
+  },
+  {
+    "question": "Who schedules Spark tasks?",
+    "choices": [
+      "Driver",
+      "ADLS"
+    ],
+    "correct_index": 0,
+    "explanation": "The driver coordinates tasks."
+  },
+  {
+    "question": "1 Gbps equals?",
+    "choices": [
+      "125 MB/s",
+      "1000 MB/s"
+    ],
+    "correct_index": 0,
+    "explanation": "Divide bits by eight."
+  },
+  {
+    "question": "60 GB at 100 MB/s takes?",
+    "choices": [
+      "6 min",
+      "10 min"
+    ],
+    "correct_index": 1,
+    "explanation": "600 seconds."
+  },
+  {
+    "question": "Locality reduces?",
+    "choices": [
+      "Data movement",
+      "All failures"
+    ],
+    "correct_index": 0,
+    "explanation": "Compute closer to data."
+  },
+  {
+    "question": "2 TB at replication factor 3?",
+    "choices": [
+      "2 TB",
+      "6 TB"
+    ],
+    "correct_index": 1,
+    "explanation": "Three copies."
+  },
+  {
+    "question": "Parallel tasks 5,5,5,40 seconds: ideal stage?",
+    "choices": [
+      "40",
+      "55"
+    ],
+    "correct_index": 0,
+    "explanation": "Wait for the slowest."
+  },
+  {
+    "question": "Lineage allows?",
+    "choices": [
+      "Reconstruct partitions",
+      "Eliminate shuffle"
+    ],
+    "correct_index": 0,
+    "explanation": "Dependencies permit recomputation."
+  },
+  {
+    "question": "Retry may duplicate which write?",
+    "choices": [
+      "Unconditional append",
+      "Deterministic replacement"
+    ],
+    "correct_index": 0,
+    "explanation": "Append repeats records."
+  },
+  {
+    "question": "One task reads 50 GB and others 200 MB: investigate?",
+    "choices": [
+      "Key distribution",
+      "Notebook theme"
+    ],
+    "correct_index": 0,
+    "explanation": "Possible skew."
+  }
+]

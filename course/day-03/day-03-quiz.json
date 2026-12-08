@@ -1,0 +1,110 @@
+[
+  {
+    "question": "Distributed file storage?",
+    "choices": [
+      "YARN",
+      "HDFS"
+    ],
+    "correct_index": 1,
+    "explanation": "HDFS stores blocks."
+  },
+  {
+    "question": "Cluster-wide resource allocation?",
+    "choices": [
+      "NameNode",
+      "ResourceManager"
+    ],
+    "correct_index": 1,
+    "explanation": "ResourceManager allocates resources."
+  },
+  {
+    "question": "Application-specific coordination?",
+    "choices": [
+      "ApplicationMaster",
+      "DataNode"
+    ],
+    "correct_index": 0,
+    "explanation": "ApplicationMaster manages an application."
+  },
+  {
+    "question": "16 cores, 60 GB, containers of 4 cores/16 GB: capacity?",
+    "choices": [
+      "3",
+      "4"
+    ],
+    "correct_index": 0,
+    "explanation": "Memory limits to three."
+  },
+  {
+    "question": "Combiner purpose?",
+    "choices": [
+      "Local aggregation",
+      "Replication"
+    ],
+    "correct_index": 0,
+    "explanation": "Reduce shuffle volume."
+  },
+  {
+    "question": "Combiner always runs exactly once?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 1,
+    "explanation": "Optional execution."
+  },
+  {
+    "question": "Block vs split?",
+    "choices": [
+      "Same always",
+      "Storage vs processing"
+    ],
+    "correct_index": 1,
+    "explanation": "Separate abstractions."
+  },
+  {
+    "question": "Spark iterative advantage?",
+    "choices": [
+      "No disks",
+      "Reuse persisted data"
+    ],
+    "correct_index": 1,
+    "explanation": "Can avoid repeated materialization."
+  },
+  {
+    "question": "120 TB raw, replication 3: logical capacity?",
+    "choices": [
+      "40 TB",
+      "120 TB"
+    ],
+    "correct_index": 0,
+    "explanation": "120/3."
+  },
+  {
+    "question": "Spark requires HDFS and YARN?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 1,
+    "explanation": "Other deployments supported."
+  },
+  {
+    "question": "100 mappers \u00d7 100 keys after combining?",
+    "choices": [
+      "1000",
+      "10000"
+    ],
+    "correct_index": 1,
+    "explanation": "100\u00d7100."
+  },
+  {
+    "question": "Operator resembling combiner?",
+    "choices": [
+      "Exchange",
+      "Partial HashAggregate"
+    ],
+    "correct_index": 1,
+    "explanation": "Partial aggregation combines locally."
+  }
+]
