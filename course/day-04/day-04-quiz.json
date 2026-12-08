@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "Who maintains the HDFS namespace?",
+    "answer": "The NameNode."
+  },
+  {
+    "id": 2,
+    "question": "Who stores block bytes?",
+    "answer": "DataNodes."
+  },
+  {
+    "id": 3,
+    "question": "How many 128 MiB blocks does 300 MiB require?",
+    "answer": "Three: 128, 128 and 44 MiB."
+  },
+  {
+    "id": 4,
+    "question": "How much replica payload at RF=3?",
+    "answer": "900 MiB, excluding overhead."
+  },
+  {
+    "id": 5,
+    "question": "Is the last block necessarily full?",
+    "answer": "No."
+  },
+  {
+    "id": 6,
+    "question": "What is FsImage?",
+    "answer": "A checkpoint of namespace metadata."
+  },
+  {
+    "id": 7,
+    "question": "What do edit logs contain?",
+    "answer": "Namespace operations since a checkpoint."
+  },
+  {
+    "id": 8,
+    "question": "Why can small files cause pressure?",
+    "answer": "They multiply metadata entries, file opens and planning work."
+  },
+  {
+    "id": 9,
+    "question": "Does the client stream file bytes through the NameNode?",
+    "answer": "No, through DataNodes."
+  },
+  {
+    "id": 10,
+    "question": "Is a Spark partition an HDFS block?",
+    "answer": "No; it is a unit of processing."
+  }
+]

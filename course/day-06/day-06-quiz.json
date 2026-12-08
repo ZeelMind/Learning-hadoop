@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "Why separate storage from compute?",
+    "answer": "They can scale independently."
+  },
+  {
+    "id": 2,
+    "question": "Is ADLS a local worker disk?",
+    "answer": "No."
+  },
+  {
+    "id": 3,
+    "question": "How much raw data is 400 GiB/day for 14 days?",
+    "answer": "5,600 GiB."
+  },
+  {
+    "id": 4,
+    "question": "What does HDFS RF=3 imply for that payload?",
+    "answer": "16,800 GiB of replicas before overhead."
+  },
+  {
+    "id": 5,
+    "question": "Should that multiplier be used for ADLS billing?",
+    "answer": "No; use the service's tier and pricing."
+  },
+  {
+    "id": 6,
+    "question": "Which command lists HDFS files?",
+    "answer": "hdfs dfs -ls."
+  },
+  {
+    "id": 7,
+    "question": "What does locality try to reduce?",
+    "answer": "Data movement or the cost of reaching the data."
+  },
+  {
+    "id": 8,
+    "question": "What is the 24 GiB / 2 GiB per second floor?",
+    "answer": "12 seconds, ignoring other costs."
+  },
+  {
+    "id": 9,
+    "question": "One task has much more input and takes longer: what might that suggest?",
+    "answer": "Skew; confirm with task and partition metrics."
+  },
+  {
+    "id": 10,
+    "question": "What three metrics help diagnose a slow Spark stage?",
+    "answer": "Examples: duration, input/shuffle bytes, records and spill."
+  }
+]

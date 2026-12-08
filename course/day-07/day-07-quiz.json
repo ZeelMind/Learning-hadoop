@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "What is a partition?",
+    "answer": "A logical slice of work or data, depending on context."
+  },
+  {
+    "id": 2,
+    "question": "Why use integer cents?",
+    "answer": "To avoid binary floating-point rounding in the sums."
+  },
+  {
+    "id": 3,
+    "question": "How much raw data is retained?",
+    "answer": "18,000 GiB."
+  },
+  {
+    "id": 4,
+    "question": "How much HDFS replica payload is needed?",
+    "answer": "54,000 GiB before overhead."
+  },
+  {
+    "id": 5,
+    "question": "What is the evenly distributed per-worker estimate?",
+    "answer": "4,500 GiB before headroom."
+  },
+  {
+    "id": 6,
+    "question": "Does the NameNode hold retail file bytes?",
+    "answer": "No, DataNodes hold block payloads."
+  },
+  {
+    "id": 7,
+    "question": "What is an under-replicated block?",
+    "answer": "A readable block below its desired replica count."
+  },
+  {
+    "id": 8,
+    "question": "Can Spark retry restore permanently missing source bytes?",
+    "answer": "No."
+  },
+  {
+    "id": 9,
+    "question": "Why do a local partial aggregation?",
+    "answer": "To reduce records sent in a shuffle when there are repeated keys."
+  },
+  {
+    "id": 10,
+    "question": "What audit should reconcile row counts?",
+    "answer": "Input equals accepted plus rejected."
+  },
+  {
+    "id": 11,
+    "question": "Why size ADLS separately from compute?",
+    "answer": "Storage and processing can scale independently."
+  },
+  {
+    "id": 12,
+    "question": "What could identify a straggler?",
+    "answer": "One task has unusually high duration and corresponding excess input or shuffle bytes."
+  }
+]

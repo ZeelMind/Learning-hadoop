@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "What does a mapper emit?",
+    "answer": "Intermediate key–value pairs."
+  },
+  {
+    "id": 2,
+    "question": "Which step sends records between workers?",
+    "answer": "The shuffle."
+  },
+  {
+    "id": 3,
+    "question": "What does sorting/grouping accomplish?",
+    "answer": "It brings each reducer’s values together by key."
+  },
+  {
+    "id": 4,
+    "question": "Can a Hadoop combiner be required for correctness?",
+    "answer": "No."
+  },
+  {
+    "id": 5,
+    "question": "Why carry sum and count for an average?",
+    "answer": "It preserves weighting when partials have different sizes."
+  },
+  {
+    "id": 6,
+    "question": "What creates a hot key?",
+    "answer": "Many records share a single key."
+  },
+  {
+    "id": 7,
+    "question": "What determines completion under the simple skew model?",
+    "answer": "The busiest reducer."
+  },
+  {
+    "id": 8,
+    "question": "Will more reducers alone fix one hot key?",
+    "answer": "Not necessarily; one key can remain assigned to one reducer."
+  },
+  {
+    "id": 9,
+    "question": "Where should you check real Spark skew?",
+    "answer": "Actual task duration, input and shuffle metrics."
+  },
+  {
+    "id": 10,
+    "question": "What is a safe basic local aggregate for word count?",
+    "answer": "Sum emitted counts by word."
+  }
+]

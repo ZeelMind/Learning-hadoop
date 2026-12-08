@@ -1,0 +1,99 @@
+[
+  {
+    "question": "Which V describes arrival speed?",
+    "choices": [
+      "Volume",
+      "Velocity",
+      "Variety"
+    ],
+    "correct_index": 1,
+    "explanation": "Velocity is arrival rate."
+  },
+  {
+    "question": "Increasing RAM on one machine is?",
+    "choices": [
+      "Horizontal",
+      "Vertical"
+    ],
+    "correct_index": 1,
+    "explanation": "Scale up."
+  },
+  {
+    "question": "4 workers with 8 slots each have?",
+    "choices": [
+      "8",
+      "32",
+      "128"
+    ],
+    "correct_index": 1,
+    "explanation": "4 \u00d7 8 = 32."
+  },
+  {
+    "question": "100 tasks and 32 slots require how many ideal waves?",
+    "choices": [
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_index": 1,
+    "explanation": "Ceiling(100/32) = 4."
+  },
+  {
+    "question": "HDFS primarily provides?",
+    "choices": [
+      "Storage",
+      "SQL",
+      "Scheduling"
+    ],
+    "correct_index": 0,
+    "explanation": "Distributed file storage."
+  },
+  {
+    "question": "Spark primarily provides?",
+    "choices": [
+      "Permanent storage",
+      "Computation"
+    ],
+    "correct_index": 1,
+    "explanation": "Distributed computation."
+  },
+  {
+    "question": "10% serial fraction limits speedup to?",
+    "choices": [
+      "2x",
+      "10x",
+      "Unlimited"
+    ],
+    "correct_index": 1,
+    "explanation": "1/0.1 = 10."
+  },
+  {
+    "question": "Which is an action?",
+    "choices": [
+      "filter",
+      "select",
+      "collect"
+    ],
+    "correct_index": 2,
+    "explanation": "collect requests results."
+  },
+  {
+    "question": "Must all data fit in RAM?",
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "correct_index": 1,
+    "explanation": "Partitions and spill permit incremental processing."
+  },
+  {
+    "question": "16 tasks, 64 slots: initial utilization?",
+    "choices": [
+      "16%",
+      "25%",
+      "100%"
+    ],
+    "correct_index": 1,
+    "explanation": "16/64 = 25%."
+  }
+]

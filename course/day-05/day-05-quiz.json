@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "Why cross rack boundaries?",
+    "answer": "Reduce correlated replica loss."
+  },
+  {
+    "id": 2,
+    "question": "Which way do write ACKs travel?",
+    "answer": "Back through the DataNode pipeline to the client."
+  },
+  {
+    "id": 3,
+    "question": "Heartbeat or block report: which inventories blocks?",
+    "answer": "Block report."
+  },
+  {
+    "id": 4,
+    "question": "What is under-replication?",
+    "answer": "Fewer healthy replicas than desired, but the block may still be readable."
+  },
+  {
+    "id": 5,
+    "question": "Can HDFS recreate bytes if all replicas are gone?",
+    "answer": "No."
+  },
+  {
+    "id": 6,
+    "question": "Why use checksums?",
+    "answer": "To detect corruption."
+  },
+  {
+    "id": 7,
+    "question": "Does NameNode replication store user data blocks?",
+    "answer": "No, HA preserves access to namespace service."
+  },
+  {
+    "id": 8,
+    "question": "What is a Standby NameNode for?",
+    "answer": "To take over when the Active fails."
+  },
+  {
+    "id": 9,
+    "question": "Can a Spark task retry fix missing source data?",
+    "answer": "No."
+  },
+  {
+    "id": 10,
+    "question": "Does RF=3 mean protection from every three failures?",
+    "answer": "No; placement and failure correlation matter."
+  }
+]
